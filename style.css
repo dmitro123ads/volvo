@@ -76,13 +76,43 @@ h1 {
     color: white;
     padding-left: 5px;
     width: 100px;
+    animation-name: logo;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+}
+@keyframes logo{
+    0%{ translate: -100%;
+    background-color: red;}
+    
+    100%{
+        translate: 92ch;
+        background-color: blue;
+    }
 }
 
 h2 {
     color: var(--title_color);
     font-size: 51px;
+    animation-name: text;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in;
+    animation-direction: alternate;
+    
 }
+@keyframes text{
+    0%{
+    background-color: red;
+color: blue;}
 
+    
+    100%{
+        color: red;
+        background-color: blue;
+    }
+}
 .main_text {
     color: var(--aditional_text);
     font-size: 22px;
@@ -114,8 +144,22 @@ h2 {
     background-color: rgb(207, 0, 0);
     box-shadow: 1px 2px 2px 1px black;
     transform: translateY(-3px);
+    animation-name: spin;
+    animation-duration: 1s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    
+    
 }
+@keyframes spin{
+    0%{
+        rotate: 0deg;
+    }
 
+    100%{
+        rotate: 180deg;
+    }
+}
 .product-card {
     transition: box-shadow;
     transition-timing-function: ease-out;
@@ -127,6 +171,18 @@ h2 {
 .product-card:hover {
     transform: translateY(-6px);
     box-shadow: 1px 2px 2px 1px rgb(80, 80, 80);
+    animation-name: chenge;
+    animation-duration: 1s;
+    animation-timing-function: liner;
+    
+}
+@keyframes chenge{
+    0%{
+
+    }
+    100%{
+        scale: 1.1%;
+    }
 }
 
 .product-actions {
